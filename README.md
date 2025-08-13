@@ -2,15 +2,15 @@
 
 Tool to create QR codes.
 
+![qr_code](qr_code.png)
+
 ## Usage
 
 ### Installation
 
-`poetry env activate`
-
-`poetry install`
-
-`poetry shell`
+1. `poetry env activate`
+2. `poetry install`
+3. `poetry shell`
 
 ### Execution
 
